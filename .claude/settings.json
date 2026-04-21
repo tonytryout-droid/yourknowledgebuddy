@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Kekab/.claude/projects/c--Users-Kekab-yourknowledgebuddy-yourknowledgebuddy/memory/**)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --no-eslint --src-dir --import-alias \"@/*\" --no-git)",
+      "Bash(where node:*)",
+      "Bash(export PATH=\"/c/Program Files/nodejs:$PATH\")",
+      "Bash(npx --version)",
+      "Bash(\"/c/Program Files/nodejs/npx.cmd\" --version)",
+      "Bash(export PATH=\"/c/Program Files/nodejs:/c/Users/Kekab/AppData/Roaming/npm:$PATH\")",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --no-eslint --src-dir --import-alias \"@/*\" --no-git --yes)",
+      "Bash(\"/c/Program Files/nodejs/npx.cmd\" create-next-app@latest . --typescript --tailwind --app --no-eslint --src-dir --import-alias \"@/*\" --no-git --yes)",
+      "Bash(\"/c/Program Files/nodejs/npm.cmd\" install)",
+      "Bash(\"/c/Program Files/nodejs/npm.cmd\" list next react react-dom framer-motion)",
+      "Bash(\"/c/Program Files/nodejs/npm.cmd\" run typecheck)",
+      "Bash(\"/c/Program Files/nodejs/npm.cmd\" run build)",
+      "WebFetch(domain:coachfocus.qodeinteractive.com)"
+    ]
+  }
+}
