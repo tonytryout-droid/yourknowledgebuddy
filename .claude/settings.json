@@ -1,4 +1,5 @@
 {
+  "enabledMcpjsonServers": ["stitch"],
   "permissions": {
     "allow": [
       "Read(//c/Users/Kekab/.claude/projects/c--Users-Kekab-yourknowledgebuddy-yourknowledgebuddy/memory/**)",
