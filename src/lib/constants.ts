@@ -12,11 +12,11 @@ export interface SocialLink {
 
 export const NAV_LINKS: NavLink[] = [
   { id: 'home',       label: 'Home',     href: '/' },
-  { id: 'services',   label: 'Services', href: '#services' },
-  { id: 'stories',    label: 'Stories',  href: '#stories' },
-  { id: 'videos',     label: 'Videos',   href: '#videos' },
-  { id: 'blog',       label: 'Blog',     href: '#blog' },
-  { id: 'about',      label: 'About',    href: '#about' },
+  { id: 'services',   label: 'Services', href: '/services' },
+  { id: 'stories',    label: 'Stories',  href: '/#stories' },
+  { id: 'videos',     label: 'Videos',   href: '/#videos' },
+  { id: 'blog',       label: 'Blog',     href: '/#blog' },
+  { id: 'about',      label: 'About',    href: '/#about' },
 ]
 
 export const SOCIAL_LINKS: SocialLink[] = [
