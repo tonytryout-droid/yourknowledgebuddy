@@ -26,17 +26,17 @@ const serviceLinks = [
 ]
 
 const destinationLinks = [
-  { label: 'United Kingdom', href: '#services' },
-  { label: 'Canada',         href: '#services' },
-  { label: 'Australia',      href: '#services' },
-  { label: 'Ireland',        href: '#services' },
-  { label: 'New Zealand',    href: '#services' },
+  { label: 'United Kingdom', href: '/countries/uk' },
+  { label: 'Canada',         href: '/#services' },
+  { label: 'Australia',      href: '/#services' },
+  { label: 'Ireland',        href: '/#services' },
+  { label: 'New Zealand',    href: '/#services' },
 ]
 
 const resourceLinks = [
   { label: 'Watch on YouTube', href: EXTERNAL_URLS.youtube },
-  { label: 'Blog',             href: '#blog' },
-  { label: 'Success Stories',  href: '#stories' },
+  { label: 'Blog',             href: '/#blog' },
+  { label: 'Success Stories',  href: '/#stories' },
   { label: 'Book a Call',      href: EXTERNAL_URLS.bookCall },
 ]
 

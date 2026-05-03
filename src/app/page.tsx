@@ -1,6 +1,7 @@
 import { Nav } from '@/components/sections/Nav'
 import { Hero } from '@/components/sections/Hero'
 import { TrustBar } from '@/components/sections/TrustBar'
+import { Process } from '@/components/sections/Process'
 import { Services } from '@/components/sections/Services'
 import { Testimonials } from '@/components/sections/Testimonials'
 import { Videos } from '@/components/sections/Videos'
@@ -17,6 +18,7 @@ export default function Home() {
       <main>
         <Hero />
         <TrustBar />
+        <Process />
         <Services />
         <Testimonials />
         <Videos />
